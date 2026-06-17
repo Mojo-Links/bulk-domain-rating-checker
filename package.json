@@ -1,0 +1,39 @@
+{
+  "name": "bulk-domain-rating-checker",
+  "version": "1.0.0",
+  "description": "Bulk-check Ahrefs Domain Rating (DR) for a list of domains from the command line. Uses Ahrefs' free public DR endpoint, so no API key is required.",
+  "type": "module",
+  "bin": {
+    "bulk-dr": "bin/cli.js"
+  },
+  "exports": "./src/engine.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ahrefs",
+    "domain-rating",
+    "dr",
+    "seo",
+    "backlinks",
+    "link-building",
+    "prospecting",
+    "cli"
+  ],
+  "homepage": "https://mojolinks.com/tools/bulk-domain-rating-checker/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mojo-Links/bulk-domain-rating-checker.git"
+  },
+  "author": "Mojo Links LLC (https://mojolinks.com)",
+  "license": "MIT"
+}
